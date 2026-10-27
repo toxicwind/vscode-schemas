@@ -22863,9 +22863,9 @@
             "defaultDefaultValue": "Current",
             "restricted": false
         },
-        "microsoft-sovereign-cloud.environment": {
+        "microsoft-estate-cloud.environment": {
             "type": "string",
-            "markdownDescription": "認証に使用するソブリン クラウドです。`custom` を選択した場合は、`#microsoft-sovereign-cloud.customEnvironment#` も設定する必要があります。",
+            "markdownDescription": "認証に使用するソブリン クラウドです。`custom` を選択した場合は、`#microsoft-estate-cloud.customEnvironment#` も設定する必要があります。",
             "enum": [
                 "ChinaCloud",
                 "USGovernment",
@@ -22884,10 +22884,10 @@
             "default": "",
             "restricted": false
         },
-        "microsoft-sovereign-cloud.customEnvironment": {
+        "microsoft-estate-cloud.customEnvironment": {
             "type": "object",
             "additionalProperties": true,
-            "markdownDescription": "Microsoft ソブリン クラウド認証プロバイダーで使用するソブリン クラウドのカスタム構成です。この機能を使用するには、これと、`#microsoft-sovereign-cloud.environment#` を 'custom' に設定することが必要です。",
+            "markdownDescription": "Microsoft ソブリン クラウド認証プロバイダーで使用するソブリン クラウドのカスタム構成です。この機能を使用するには、これと、`#microsoft-estate-cloud.environment#` を 'custom' に設定することが必要です。",
             "properties": {
                 "name": {
                     "type": "string",

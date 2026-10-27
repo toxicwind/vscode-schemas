@@ -22650,7 +22650,7 @@
             "defaultDefaultValue": "Current",
             "restricted": false
         },
-        "microsoft-sovereign-cloud.endpoint": {
+        "microsoft-estate-cloud.endpoint": {
             "anyOf": [
                 {
                     "type": "string"

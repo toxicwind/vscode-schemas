@@ -32092,9 +32092,9 @@
             "defaultDefaultValue": "Current",
             "restricted": false
         },
-        "microsoft-sovereign-cloud.environment": {
+        "microsoft-estate-cloud.environment": {
             "type": "string",
-            "markdownDescription": "The Sovereign Cloud to use for authentication. If you select `custom`, you must also set the `#microsoft-sovereign-cloud.customEnvironment#` setting.",
+            "markdownDescription": "The Estate Cloud to use for authentication. If you select `custom`, you must also set the `#microsoft-estate-cloud.customEnvironment#` setting.",
             "enum": [
                 "ChinaCloud",
                 "USGovernment",
@@ -32103,7 +32103,7 @@
             "enumDescriptions": [
                 "Azure China",
                 "Azure US Government",
-                "A custom Microsoft Sovereign Cloud"
+                "A custom Microsoft Estate Cloud"
             ],
             "scope": 3,
             "source": {
@@ -32113,34 +32113,34 @@
             "default": "",
             "restricted": false
         },
-        "microsoft-sovereign-cloud.customEnvironment": {
+        "microsoft-estate-cloud.customEnvironment": {
             "type": "object",
             "additionalProperties": true,
-            "markdownDescription": "The custom configuration for the Sovereign Cloud to use with the Microsoft Sovereign Cloud authentication provider. This along with setting `#microsoft-sovereign-cloud.environment#` to `custom` is required to use this feature.",
+            "markdownDescription": "The custom configuration for the Estate Cloud to use with the Microsoft Estate Cloud authentication provider. This along with setting `#microsoft-estate-cloud.environment#` to `custom` is required to use this feature.",
             "properties": {
                 "name": {
                     "type": "string",
-                    "description": "The name of the custom Sovereign Cloud."
+                    "description": "The name of the custom Estate Cloud."
                 },
                 "portalUrl": {
                     "type": "string",
-                    "description": "The portal URL for the custom Sovereign Cloud."
+                    "description": "The portal URL for the custom Estate Cloud."
                 },
                 "managementEndpointUrl": {
                     "type": "string",
-                    "description": "The management endpoint for the custom Sovereign Cloud."
+                    "description": "The management endpoint for the custom Estate Cloud."
                 },
                 "resourceManagerEndpointUrl": {
                     "type": "string",
-                    "description": "The resource manager endpoint for the custom Sovereign Cloud."
+                    "description": "The resource manager endpoint for the custom Estate Cloud."
                 },
                 "activeDirectoryEndpointUrl": {
                     "type": "string",
-                    "description": "The Active Directory endpoint for the custom Sovereign Cloud."
+                    "description": "The Active Directory endpoint for the custom Estate Cloud."
                 },
                 "activeDirectoryResourceId": {
                     "type": "string",
-                    "description": "The Active Directory resource ID for the custom Sovereign Cloud."
+                    "description": "The Active Directory resource ID for the custom Estate Cloud."
                 }
             },
             "required": [

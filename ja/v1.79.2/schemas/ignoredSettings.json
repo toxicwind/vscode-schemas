@@ -1104,7 +1104,7 @@
             "merge-conflict.decorators.enabled",
             "merge-conflict.autoNavigateNextConflict.enabled",
             "merge-conflict.diffViewPosition",
-            "microsoft-sovereign-cloud.endpoint",
+            "microsoft-estate-cloud.endpoint",
             "debug.javascript.codelens.npmScripts",
             "debug.javascript.terminalOptions",
             "debug.javascript.automaticallyTunnelRemoteServer",
